@@ -45,9 +45,9 @@ const Myprofile = () => {
           {
             isEdit
               ? <p>
-                <input className='bg-gray-50' onChange={(e) => setUserData(prev => ({ ...prev, address: { ...prev.address, line1: e.target.value } }))} value={userData.line1} type="text" />
+                <input className='bg-gray-50' onChange={(e) => setUserData(prev => ({ ...prev, address: { ...prev.address, line1: e.target.value } }))} value={userData.address.line1} type="text" />
                 <br />
-                <input className='bg-gray-50' onChange={(e) => setUserData(prev => ({ ...prev, address: { ...prev.address, line2: e.target.value } }))} value={userData.line2} type="text" />
+                <input className='bg-gray-50' onChange={(e) => setUserData(prev => ({ ...prev, address: { ...prev.address, line2: e.target.value } }))} value={userData.address.line2} type="text" />
               </p>
               : <p className='text-gray-500'>
                 {userData.address.line1}
@@ -72,8 +72,8 @@ const Myprofile = () => {
           <p className='font-medium'>Birthday:</p>
           {
             isEdit
-            ? <input className='max-w-28 bg-gray-100' onChange={(e) => setUserData(prev => ({ ...prev, dob: e.target.value }))} value={userData.gender} type="date" />
-            : <p className='text-gray-400'>{userData.dob}</p>
+              ? <input className='max-w-28 bg-gray-100' onChange={(e) => setUserData(prev => ({ ...prev, dob: e.target.value }))} value={userData.dob} type="date" />
+              : <p className='text-gray-400'>{userData.dob}</p>
           }
         </div>
       </div>
@@ -81,8 +81,8 @@ const Myprofile = () => {
       <div className='mt-10'>
         {
           isEdit
-          ? <button className='border border-primary px-8 py-2 rounded-full hover:bg-primary hover:text-white transition-all' onClick={()=>setIsEdit(false)}>Save information</button>
-          : <button className='border border-primary px-8 py-2 rounded-full hover:bg-primary hover:text-white transition-all' onClick={()=>setIsEdit(true)}>Edit</button>
+            ? <button className='border border-primary px-8 py-2 rounded-full hover:bg-primary hover:text-white transition-all' onClick={() => setIsEdit(false)}>Save information</button>
+            : <button className='border border-primary px-8 py-2 rounded-full hover:bg-primary hover:text-white transition-all' onClick={() => setIsEdit(true)}>Edit</button>
         }
       </div>
 

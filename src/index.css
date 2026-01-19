@@ -1,13 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Outfit:wght@100..900&family=Prociono&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply text-zinc-900 bg-white antialiased;
+}
 
 .active hr{
     @apply block;
 }
 *{
     font-family: Outfit;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 ::-webkit-scrollbar{
@@ -17,5 +25,4 @@
     .active p{
         @apply text-white bg-primary
     }
-    
 }
